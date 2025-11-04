@@ -1,0 +1,12 @@
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #3f4349;
+  color: white;
+
+  .logo h1 {
+    margin: 0;
+  }
+}
